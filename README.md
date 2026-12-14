@@ -1,2 +1,2 @@
 # JavaScript
-learning &amp; creating with javascript
+learning &amp; creation with javascript
