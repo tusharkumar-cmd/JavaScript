@@ -24,3 +24,4 @@ console.log();
 
 // "===" strict check: check whether the values as well as data types are equal or not 
 console.log("2" === 2) //false
+console.log();
