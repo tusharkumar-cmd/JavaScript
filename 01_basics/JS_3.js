@@ -1,6 +1,6 @@
 // DataTypes
 
-"use strict" // treats all JS code as newer version 
+"use strict" // treats all JS code as newer version of javascript
 
 // alert("hello")
 // alert(3+3) 
@@ -29,7 +29,7 @@ let isLog=false
 //NON PRIMITIVE
 //object
 
-console.log(typeof "hello")
+console.log(typeof "hello");
 console.log(typeof name)
 console.log(typeof age)
 console.log(typeof null) //object
