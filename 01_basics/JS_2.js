@@ -20,4 +20,4 @@ console.table([account_id, account_email, account_password, account_city, accoun
 /* always use "let" instead of "var", as "var" is associated with block scope {} & funtional scope that 
 changes the variable value every single time even if you write the code in another file */
 
-// semicolon (;) is optional in JavaScript
+// semicolon (;) is optional in JavaScript.
