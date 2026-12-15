@@ -15,6 +15,8 @@ let name="hello"
 let age=18
 let isLog=false
 
+//use mdn or ECMA for documentation
+
 //PRIMITIVE DATATYPES
 //number=2 pow 5
 //bigint
