@@ -1,5 +1,5 @@
 
-// string it is
+// string prototype method
 
 const s1 = "Larry"
 const s2 = "developer"
@@ -47,9 +47,18 @@ s4.substring(4, 0)  // "hard"  (treated as substring(0, 4))
 let s5 = "            hello there   "
 console.log(s5);
 console.log(s5.trim()); // trim: removes starting and ending WHITESPACES ONLY
-console.log();
+console.log(); 
 
 let s6 = "Vango-Van-Vissing"
 console.log(s6.replace('V','M')) // O/P: Mango-Van-Vissing. Replace: replaces an existing element with desired element 
 // from the look of it, it seems it only replaces the first element of the whole paragragh 
+
+console.log(s6.includes('Van')) // checks whether the variable contains the particular text or not
+
+let s7 = "one-two-three-four-five"
+console.log(s7.split('-')); // O/P: [ 'one', 'two', 'three', 'four', 'five' ]. Split converts to an array. syntax: split('separator')
+
+
+
+
 
