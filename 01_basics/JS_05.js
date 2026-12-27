@@ -20,7 +20,7 @@ let str3 =  str1 + str2
 console.log(str3);
 console.log();
 
-console.log(1 + 2 + 3); //6
+console.log(1 + 2 + 3); // 6
 console.log("1" + 2 ); //12 [If string first, then converts everything into string]
 console.log("1" + 2 + 3); //123
 console.log(1 + 2 + "3"); //33 [if number first, it adds up and leaves the string at last]
