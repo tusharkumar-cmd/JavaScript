@@ -5,7 +5,7 @@ const s1 = "Larry"
 const s2 = "developer"
 console.log(s1[0]);
 
-//console.log(s1 + s2 + " learning javascript"); THIS TYPE OF SYNTAX IS NOT RECOMMENDED ANYMORE
+// console.log(s1 + s2 + " learning javascript"); THIS TYPE OF SYNTAX IS NOT RECOMMENDED ANYMORE
 
 // Instead use backticks (``): it is the modern syntax
 console.log(`My name is ${s1} and I am a ${s2}`)
