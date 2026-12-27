@@ -1,5 +1,5 @@
 
-//more on data types
+// more on data types
 
 /* data are generally categorized into two parts: store and access, close to "call by value" & "call by reference" */
 
