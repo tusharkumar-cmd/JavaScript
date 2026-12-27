@@ -6,7 +6,7 @@ console.log(2 == 1);
 console.log(2 != 1);
 console.log();
 
-console.log("2" > 1) //true
+console.log("2" > 1) // true
 console.log();
 
 console.log(null > 0); //false
