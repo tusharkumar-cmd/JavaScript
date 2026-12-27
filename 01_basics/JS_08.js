@@ -10,9 +10,9 @@ let x2 = x1
 console.log(x2);
 x2 = "France" // x2 assignment overriden
 console.log(x2);
-console.log(x1); //og value doesnt changes
+console.log(x1); // og value doesnt changes
 x1 = "Russia"
-console.log(x1); //og value overriden
+console.log(x1); // og value overriden
 console.log();
 
 let user1 = {
