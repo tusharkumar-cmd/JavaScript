@@ -24,15 +24,15 @@ console.log()
 
 let s4 = new String("hard-working")
 let s4_1 = s4.substring(0,8) //substring includes starting and exclude the ending point. Substring returns the value b/w starting and ending points
-console.log(s4_1);
+console.log(`substring: ` + s4_1);
 console.log();
 
 let s4_2 = s4.slice(-10) // 10 characters from the end
-console.log(s4_2);
-let s4_2_1 = s4.slice(10) // exclude 10 characters form the beginning
-console.log(s4_2_1);
+console.log(`slice(-10): ` + s4_2);
+let s4_2_1 = s4.slice(10) // exclude 10 characters from the beginning
+console.log(`slice(10): ` + s4_2_1);
 let s4_3 = s4.slice(-9,-4) // skips 4 characters form the end and goes forward upto 9 characters from the very end
-console.log(s4_3);
+console.log(`slice(-9,-4): ` + s4_3);
 console.log();
 /* 
 Substring and slice are nearly the same
